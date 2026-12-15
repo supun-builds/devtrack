@@ -1,0 +1,1 @@
+</main><footer class="footer">DevTrack · Local internship workspace</footer></div><div id="toast-region" role="region" aria-label="Notifications" aria-live="polite"></div><div id="a11y-announcer" class="visually-hidden" aria-live="polite"></div></body></html>

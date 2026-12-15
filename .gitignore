@@ -1,0 +1,18 @@
+
+# Local database credentials - NEVER upload
+/config/config.php
+
+# Logs
+*.log
+
+# Database backup files (keep database/database.sql tracked)
+/backups/
+/database/*backup*.sql
+/database/*dump*.sql
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/

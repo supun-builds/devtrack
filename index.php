@@ -1,0 +1,1 @@
+<?php require __DIR__.'/config/bootstrap.php';$n=(int)db()->query('SELECT COUNT(*) FROM users')->fetchColumn();if(!$n)redirect('setup.php');if(current_user())redirect('dashboard.php');redirect('login.php');
